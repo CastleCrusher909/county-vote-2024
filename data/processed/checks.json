@@ -1,0 +1,80 @@
+{
+ "fec_trump": 77302580.0,
+ "fec_harris": 75017613.0,
+ "our_trump": 77294799,
+ "our_harris": 75006739,
+ "states_exact": 46,
+ "states_off": {
+  "AK": {
+   "g": -51.0,
+   "d": -336.0
+  },
+  "MA": {
+   "g": 5.0,
+   "d": 27.0
+  },
+  "NH": {
+   "g": 55.0,
+   "d": 8.0
+  },
+  "OR": {
+   "g": -8778.0,
+   "d": -12190.0
+  },
+  "VA": {
+   "g": 988.0,
+   "d": 1617.0
+  }
+ },
+ "medsl_n": 2899,
+ "medsl_within_0_1": 98.41324594687823,
+ "medsl_within_1": 99.8965160400138,
+ "medsl_states": 45,
+ "medsl_gt1": [
+  {
+   "county": "Sherman County",
+   "state": "Texas",
+   "d": 4.7
+  },
+  {
+   "county": "Cumberland County",
+   "state": "Maine",
+   "d": 1.1
+  },
+  {
+   "county": "Jackson County",
+   "state": "Missouri",
+   "d": 23.8
+  }
+ ],
+ "oregon_max_diff": 0.3764211895855851,
+ "mae_with_state": 9.034521410284194,
+ "mae_trees": 11.341584692060383,
+ "more_votes_than_people": [
+  {
+   "county": "Mineral County",
+   "state": "Colorado",
+   "total": 753,
+   "population": 729
+  },
+  {
+   "county": "Loving County",
+   "state": "Texas",
+   "total": 97,
+   "population": 33
+  },
+  {
+   "county": "Kenedy County",
+   "state": "Texas",
+   "total": 158,
+   "population": 145
+  }
+ ],
+ "predicted_range": [
+  -80.4786000043643,
+  83.49096461732682
+ ],
+ "trump_share_of_rows": 85.15228426395939,
+ "tiny_in_top25": 1,
+ "tiny_in_top100": 5
+}
